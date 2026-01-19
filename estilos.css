@@ -1,0 +1,107 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-image: url("images/Marketing-Digital.jpg");
+    background-size: cover;
+    height: 300px;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header h1 {
+    color: yellow;
+    font-size: 3em;
+}
+
+header #titulos {
+   text-align: center;
+ text-shadow: 3px 3px black;
+
+}
+header #titulos h1 {   
+   text-shadow: 3px 3px black;
+}
+header #titulos h2 {   
+    color: white;
+   text-shadow: 3px 3px black;
+}
+nav {
+    padding: 10px;
+    background-color: darkblue;
+    display: flex;
+    justify-content: space-around;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+}
+.titulos {
+     color: blue;
+     text-align: center;
+     padding-top: 20px;
+     padding-bottom: 10px;
+}
+#quienes {
+    background-color: lightblue;
+}
+section #caja-quienes {
+    display: flex;
+   
+}
+section #izq {
+    width: 50%;    
+    margin: 30px;
+}
+section #izq img{
+    width: 90%;
+    margin-left: 10px;
+    
+}
+section #der{
+    width: 50%;    
+    margin: 30px;
+}
+#opinion {
+    background-color: antiquewhite;
+    padding: 15px;
+    
+}
+#opinion h1{
+    text-align: center;
+    
+    width: 100%;
+}
+#caja-opinion {
+    padding: 20px;
+    background-color: aliceblue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+   
+}
+#opinion .opiniones{
+    width: 30%;
+    text-align: center;
+}
+#opinion .opiniones img{
+    margin-left: 5%;
+    width: 90%;
+    border-radius: 50%;
+
+}
+footer {
+    padding: 20px;
+    background-color: grey;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+footer .caja-enlaces{
+    text-align: center;
+    padding: 20px;
+    
+}
